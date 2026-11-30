@@ -1,0 +1,295 @@
+:root {
+  --font: "Outfit", system-ui, sans-serif;
+  --tekst: #ffffff;
+  --navbar: rgba(15, 15, 15, 0.45);
+  --boks: rgba(255, 255, 255, 0.04);
+  --kant: rgba(255, 255, 255, 0.08);
+  --gull: #dea15e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--font);
+  color: var(--tekst);
+  background: linear-gradient(50deg, #141414 0%, #202020 20%, #2e2e2e 40%, #4b4a4a 50%, #2e2e2e 62%, #202020 80%, #141414 100%);
+  background-size: 220% 100%;
+  animation: bakgrunn 18s ease-in-out infinite alternate;
+}
+
+@keyframes bakgrunn {
+  from { background-position: 0% 50%; }
+  to { background-position: 100% 50%; }
+}
+
+/* ---------- Navigasjon ---------- */
+
+.navbar {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  padding: 16px 40px;
+  background: var(--navbar);
+}
+
+.navLogo {
+  height: 45px;
+  display: block;
+}
+
+.navlinks {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 28px;
+  margin-left: auto;
+}
+
+.navlinks a {
+  color: inherit;
+  font-size: 18px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.navlinks a:hover {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+/* ---------- Toppfelt ---------- */
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 50px 20px 30px;
+  text-align: center;
+}
+
+.heroLogo {
+  width: 480px;
+  max-width: 90vw;
+}
+
+.heroTittel {
+  margin: 0;
+  font-size: 64px;
+  font-weight: 700;
+}
+
+.heroInfo {
+  margin: 0;
+  max-width: 650px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* ---------- Innhold ---------- */
+
+main {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px 20px 80px;
+}
+
+.boks {
+  padding: 24px;
+  background: var(--boks);
+  border: 1px solid var(--kant);
+  border-radius: 8px;
+}
+
+h2 {
+  margin-top: 0;
+  font-size: 28px;
+}
+
+ul {
+  padding-left: 20px;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.teller {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.tellerTall {
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.tellerLabel {
+  margin-top: 8px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.skjemaRad {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  padding: 10px;
+  border: 1px solid var(--kant);
+  border-radius: 4px;
+  background: rgba(0, 0, 0, 0.3);
+  color: inherit;
+  font-family: var(--font);
+  font-size: 16px;
+}
+
+#hilsen {
+  min-height: 1.5em;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* ---------- Knapper ---------- */
+
+button {
+  font-family: var(--font);
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.knapp,
+.navKnapp {
+  padding: 10px 20px;
+  border: 1px solid var(--kant);
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.08);
+  color: inherit;
+  font-weight: 600;
+}
+
+.knapp:hover,
+.navKnapp:hover {
+  background: rgba(255, 255, 255, 0.16);
+}
+
+/* Gullknappen, som «Meld deg på» på breilan.no */
+.paamelding {
+  display: block;
+  width: 100%;
+  padding: 3px;
+  border: none;
+  border-radius: 6px;
+  background: linear-gradient(90deg, #bd6d2a, #dea15e, #fdf9e1, #dea15e, #bd6d2a);
+  background-size: 200% 100%;
+  animation: gull 4s linear infinite;
+}
+
+.paamelding span {
+  display: block;
+  padding: 12px;
+  border-radius: 4px;
+  background: #0f0f0f;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+@keyframes gull {
+  from { background-position: 0% 0; }
+  to { background-position: 200% 0; }
+}
+
+button:focus-visible,
+input:focus-visible,
+a:focus-visible {
+  outline: 3px solid var(--gull);
+  outline-offset: 2px;
+}
+
+.skjult {
+  display: none;
+}
+
+/* ---------- Bunntekst ---------- */
+
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 40px;
+  background: var(--navbar);
+}
+
+.footerLogo {
+  width: 220px;
+}
+
+.footer p {
+  margin: 0;
+  font-weight: 600;
+}
+
+/* ---------- Lys modus (oppgave 12) ---------- */
+
+body.lys {
+  --tekst: #141414;
+  --boks: rgba(255, 255, 255, 0.75);
+  --kant: rgba(0, 0, 0, 0.12);
+  --navbar: rgba(255, 255, 255, 0.6);
+  background: linear-gradient(50deg, #e9e9e9 0%, #f4f4f4 50%, #e9e9e9 100%);
+}
+
+body.lys .heroLogo,
+body.lys .navLogo,
+body.lys .footerLogo {
+  filter: invert(1);
+}
+
+body.lys input {
+  background: #ffffff;
+}
+
+/* ---------- Mobil ---------- */
+
+@media (max-width: 800px) {
+  .navbar {
+    flex-direction: column;
+    padding: 16px 20px;
+  }
+
+  .navlinks {
+    margin-left: 0;
+    justify-content: center;
+    gap: 16px;
+  }
+
+  .heroTittel {
+    font-size: 40px;
+  }
+
+  .heroInfo {
+    font-size: 18px;
+  }
+}

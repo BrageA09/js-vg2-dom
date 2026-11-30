@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bollefabrikken på Breivang VGS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1 id="tittel">Bollefabrikken på Breivang VGS</h1>
+
+  <main>
+    <section class="spill">
+      <button id="bolle" aria-label="Bak en bolle">Bak!</button>
+      <p id="antall">0 boller</p>
+      <p id="perSekund">0 boller per sekund</p>
+      <p id="melding" aria-live="polite"></p>
+    </section>
+
+    <section class="butikk">
+      <h2>Butikk</h2>
+
+      <button id="kjopBaker">Kjøp bakerlærling (10 boller)</button>
+      <p>Bakerlærlinger: <span id="antallBakere">0</span> (lager 1 bolle per sekund)</p>
+
+      <button id="kjopOvn">Kjøp steinovn (50 boller)</button>
+      <p>Steinovner: <span id="antallOvner">0</span> (lager 5 boller per sekund)</p>
+    </section>
+  </main>
+
+  <script src="oppgaver.js"></script>
+</body>
+</html>

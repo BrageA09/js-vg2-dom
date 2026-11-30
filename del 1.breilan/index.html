@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BreiLAN - Hjemmeside</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a href="#" class="navLogoLink">
+      <img class="navLogo" src="Media/Logo.png" alt="BreiLAN sin logo">
+    </a>
+    <div class="navlinks">
+      <a href="#spillSeksjon">Spill</a>
+      <a href="#lagSeksjon">Lag</a>
+      <a href="#reglerSeksjon">Regler</a>
+      <button id="fargeKnapp" class="navKnapp">Bytt farge</button>
+      <button id="lysKnapp" class="navKnapp">Darkmode</button>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <img src="Media/BreiLANslagord.png" alt="BreiLAN logo med slagordet Av ungdom, for ungdom" class="heroLogo">
+    <h1 id="tittel" class="heroTittel">Tittel kommer her</h1>
+    <p id="info" class="heroInfo">Info kommer her</p>
+  </header>
+
+  <main>
+    <section class="boks">
+      <h2>Kommer du?</h2>
+      <div class="teller">
+        <span id="antallDeltakere" class="tellerTall">0</span>
+        <span class="tellerLabel">har sagt at de kommer</span>
+      </div>
+      <button id="kommerKnapp" class="paamelding"><span>Jeg kommer!</span></button>
+    </section>
+
+    <section class="boks" id="spillSeksjon">
+      <h2>Spill</h2>
+      <ul id="spill"></ul>
+    </section>
+
+    <section class="boks" id="lagSeksjon">
+      <h2>Påmeldte lag</h2>
+      <ul id="lag"></ul>
+      <p id="antallLag"></p>
+    </section>
+
+    <section class="boks">
+      <h2>Si hei</h2>
+      <label for="navnFelt">Navnet ditt</label>
+      <div class="skjemaRad">
+        <input id="navnFelt" type="text">
+        <button id="hilsKnapp" class="knapp">Si hei</button>
+      </div>
+      <p id="hilsen" aria-live="polite"></p>
+    </section>
+
+    <section class="boks" id="reglerSeksjon">
+      <h2>Regler</h2>
+      <button id="reglerKnapp" class="knapp">Vis regler</button>
+      <ul id="regler" class="skjult">
+        <li>Ta med godt humør.</li>
+        <li>Ingen databrus etter kl. 21.</li>
+        <li>BreiLAN er et rusfritt arrangement med absolutt nulltoleranse.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <img src="Media/BreiLANslagord.png" alt="BreiLAN logo" class="footerLogo">
+    <p>LAN på Breivang videregående skole</p>
+  </footer>
+
+  <script src="oppgaver.js"></script>
+</body>
+</html>

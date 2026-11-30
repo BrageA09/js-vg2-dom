@@ -1,0 +1,80 @@
+body {
+  font-family: system-ui, sans-serif;
+  background: #1e1b2e;
+  color: #f5f0e6;
+  margin: 0;
+  padding: 2rem;
+}
+
+h1 {
+  text-align: center;
+  margin-top: 0;
+}
+
+main {
+  max-width: 800px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.spill {
+  text-align: center;
+}
+
+#bolle {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  border: 6px solid #8a4b1c;
+  background: radial-gradient(circle at 35% 35%, #f3c27a, #c47a2c 70%);
+  cursor: pointer;
+  transition: transform 0.08s;
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #4a2508;
+}
+
+#bolle:active {
+  transform: scale(0.93);
+}
+
+#antall {
+  font-size: 2.5rem;
+  margin: 1rem 0 0;
+}
+
+#melding {
+  min-height: 1.5rem;
+  color: #ffd166;
+}
+
+.butikk button {
+  display: block;
+  width: 100%;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 8px;
+  background: #3b355a;
+  color: inherit;
+  font-size: 1rem;
+  text-align: left;
+  cursor: pointer;
+}
+
+.butikk button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+button:focus-visible {
+  outline: 4px solid #7fd1ff;
+  outline-offset: 4px;
+}
+
+@media (max-width: 650px) {
+  main {
+    grid-template-columns: 1fr;
+  }
+}
