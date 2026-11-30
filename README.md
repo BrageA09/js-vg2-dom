@@ -14,6 +14,28 @@ Oppgaven er delt inn i to oppgaver: BreiLAN og Bollefabrikken på Breivang VGS. 
 
 `breilan/` har i tillegg mappen `media/` med logoene. Nettsiden er laget etter [breilan.no](https://breilan.no/). 
 
+## Hendelser du kan lytte etter
+
+
+```javascript
+element.addEventListener("hendelse", function () {
+  // koden som skal kjøres
+});
+```
+
+| Hendelse | Skjer når … |
+|---|---|
+| `"click"` | noen klikker, eks knapp|
+| `"input"` | teksten i et felt endres, for hver bokstav |
+| `"submit"` | et skjema sendes (husk `event.preventDefault()`) |
+| `"change"` | en verdi er valgt, for eksempel i en nedtrekksliste |
+| `"keydown"` | en tast trykkes ned |
+| `"mouseover"` / `"mouseout"` | musa går inn på / ut av et element |
+| `"dblclick"` | noen dobbeltklikker |
+| `"focus"` / `"blur"` | et felt blir valgt / forlatt |
+
+Full liste: [MDN – Event reference](https://developer.mozilla.org/en-US/docs/Web/Events)
+
 
 ## Når du står fast
 
