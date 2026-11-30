@@ -6,22 +6,14 @@ I denne oppgaven kobler du JavaScript til en nettside. Så langt har koden din k
 
 ## Innhold
 
-| Del | Mappe | Hva du lager |
-|---|---|---|
-| 1 | `breilan/` | Nettsiden til BreiLAN. Du viser tekst og lister, og får knapper og skjemafelt til å virke. |
-| 2 | `bollefabrikken/` | Et klikkerspill der du baker boller og kjøper bakere og ovner som baker for deg. |
-
-Begge mappene har disse filene:
+Oppgaven er delt inn i to oppgaver: BreiLAN og Bollefabrikken på Breivang VGS. Begge oppgavene inneholder ferdig .html og .css, oppgavene ligger i .js filene i hver mappe. 
 
 - `index.html` – nettsiden. Den er ferdig, og du trenger ikke endre den.
 - `style.css` – utseendet. Det er også ferdig.
 - `oppgaver.js` – her står oppgavene, og her skriver du koden din.
 
-`breilan/` har i tillegg mappen `Media/` med logoene. Nettsiden er laget etter [breilan.no](https://breilan.no/). 
+`breilan/` har i tillegg mappen `media/` med logoene. Nettsiden er laget etter [breilan.no](https://breilan.no/). 
 
-I tillegg ligger `refleksjon.md` i rotmappen. Den fyller du ut til slutt.
-
-Del 2 bygger på det du lærer i del 1, så gjør dem i den rekkefølgen.
 
 ## Når du står fast
 
