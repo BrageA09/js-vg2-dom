@@ -29,11 +29,10 @@ const lag = ["Nordlys Gaming", "Team Fløya", "Breivang Bears", "Tromsø Titans"
 // ---------- Oppgave 1: Finn et element ----------
 // Byggekloss: document.getElementById("id")
 // Finner elementet med riktig id i HTML-en, så du kan bruke det i koden.
-//
-// Eksempel (ferdig):
 
-const tittel = document.getElementById("tittel");
-console.log(tittel);
+// Eksempel (ferdig):
+//const tittel = document.getElementById("tittel");
+//console.log(tittel);
 
 // Oppgaver:
 // a) Last siden på nytt. Sjekk at konsollen viser <h1 id="tittel">.
@@ -72,7 +71,6 @@ const  infoElement= document.getElementById("info");
 infoElement.textContent = info;
 
 
-
 // ---------- Oppgave 3: Endre utseende ----------
 // Byggekloss: element.style
 // CSS-navn med bindestrek skrives sammen: background-color blir backgroundColor.
@@ -86,7 +84,6 @@ infoElement.textContent = info;
 
 
 
-
 // ---------- Oppgave 4: Reagere på et klikk ----------
 // Byggekloss: addEventListener("click", function () { ... })
 // Koden inni funksjonen kjøres hver gang knappen blir klikket.
@@ -97,12 +94,10 @@ infoElement.textContent = info;
 //   console.log("Du klikket på knappen!");
 // });
 //
-// Oppgaver:
-// a) Fjern // foran eksempelet og klikk på «Bytt farge».
+// Oppgave:
+// Fjern // foran eksempelet og klikk på «Bytt farge».
 //
 // Sjekk: Konsollen viser «Du klikket på knappen!» ved hvert klikk.
-
-
 
 
 // ---------- Oppgave 5: Klikk som endrer siden ----------
@@ -111,14 +106,15 @@ infoElement.textContent = info;
 // Oppgaver:
 // a) Legg til en linje inne i klikk-funksjonen fra oppgave 4 som gir
 //    tittel en ny farge.
-//
+// Ekstra) Klarer du å lage en løsning som bytter farger hver gang du trykker på knappen? 
+// Tips: Lag en liste med farger og en som teller når du går til neste farge. 
 // Sjekk: Tittelen bytter farge når du klikker.
 
 
 
 
 // ---------- Oppgave 6: Telle klikk ----------
-// Byggekloss: en variabel som endres ved klikk
+// Nå skal vi se på en variabel som endres ved klikk.
 // Variabelen lages utenfor funksjonen. Ellers starter den på 0 ved hvert klikk.
 //
 // Eksempel:
@@ -132,7 +128,6 @@ infoElement.textContent = info;
 // b) Når kommerKnapp klikkes, skal antall øke med 1 og vises i antallDeltakere.
 //
 // Sjekk: Tre klikk gir «3 har sagt at de kommer.»
-
 
 
 
@@ -151,9 +146,8 @@ infoElement.textContent = info;
 
 
 
-
 // ---------- Oppgave 8: Sjekk det brukeren skriver ----------
-// Her bruker du if sammen med .value.
+// Her bruker du if sammen med .value. "Value" henter inn verdien fra tekstfeltet
 //
 // Eksempel:
 // if (navnFelt.value === "") {
@@ -162,17 +156,18 @@ infoElement.textContent = info;
 //   ...
 // }
 //
-// Oppgaver:
-// a) Endre klikk-funksjonen fra oppgave 7: er feltet tomt, skal hilsen
-//    vise «Skriv navnet ditt først.»
-
+// Oppgave:
+// Endre klikk-funksjonen fra oppgave 7: er feltet tomt, skal hilsen
+// vise «Skriv navnet ditt først.»
 
 
 
 // ---------- Oppgave 9: Lage et nytt element ----------
-// Byggeklosser: document.createElement og appendChild
+// Vi skal bruke:  document.createElement og appendChild
 // Elementet vises ikke på siden før du har brukt appendChild.
-//
+// Child betyr at variabelen havner nederst på lista (DOM-treet). Vi lager med andre ord en ny PostIT lapp med createElement, skriver på lappen med 
+// li.textContent og legger det inn i arrayet med appendChild. 
+// 
 // Eksempel:
 // const li = document.createElement("li");
 // li.textContent = "Minecraft";
@@ -202,4 +197,5 @@ infoElement.textContent = info;
 // c) Vis «4 lag er påmeldt» i id="antallLag". Bruk lag.length.
 //
 // Sjekk: Siden viser fem spill, fire lag og «4 lag er påmeldt».
+
 
