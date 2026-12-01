@@ -17,7 +17,7 @@
 // ---------- Data ----------
 
 const navn = "BreiLAN";
-const info = "LAN-party i kantina på Breivang. Ta med PC, godt humør og soveposen.";
+const info = "LAN på Breivang. Ta med PC, godt humør og soveposen.";
 const spill = ["Minecraft", "Rocket League", "Fortnite", "Mario Kart", "Among Us"];
 const lag = ["Nordlys Gaming", "Team Fløya", "Breivang Bears", "Tromsø Titans"];
 
@@ -48,15 +48,28 @@ console.log(tittel);
 // ---------- Oppgave 2: Endre tekst ----------
 // Byggekloss: element.textContent = "..."
 //
-// Eksempel:
+// Bytter ut teksten i et element. Du kan skrive teksten direkte,
+// eller bruke en variabel som allerede inneholder tekst.
+//
+// Eksempel med tekst direkte:
 // tittel.textContent = "Hei!";
 //
-// Oppgaver:
-// a) Vis variabelen navn i tittel.
-// b) Vis variabelen info i infoElement.
+// Eksempel med variabel (uten anførselstegn):
+// tittel.textContent = navn;
 //
-// Sjekk: Siden viser «BreiLAN» og teksten om LAN-partyet.
+// Variablene navn og info finner du under «Data» øverst i fila (linje 19).
+// Elementene tittel og infoElement fant du i oppgave 1.
+//
+// Oppgaver:
+// a) Sett teksten i tittel til innholdet i variabelen "navn".
+// b) Sett teksten i infoElement til innholdet i variabelen info.
+//
+// Sjekk: Overskriften viser «BreiLAN», og under står teksten om LAN-partyet.
 
+
+tittel.textContent = navn;
+const  infoElement= document.getElementById("info");
+infoElement.textContent = info;
 
 
 
