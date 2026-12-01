@@ -52,7 +52,6 @@ function oppdaterSkjerm() {
 
 
 
-
 // ---------- Oppgave 2: Kjøp en bakerlærling ----------
 // Eksempel:
 // kjopBakerKnapp.addEventListener("click", function () {
@@ -87,8 +86,6 @@ function oppdaterSkjerm() {
 // a) Fjern // foran eksempelet og fyll inn det som mangler.
 //
 // Sjekk: Kjøp en baker og vent. Tallet øker med 1 hvert sekund.
-
-
 
 
 // =====================================================
