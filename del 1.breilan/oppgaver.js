@@ -66,9 +66,9 @@ const lag = ["Nordlys Gaming", "Team Fløya", "Breivang Bears", "Tromsø Titans"
 // Sjekk: Overskriften viser «BreiLAN», og under står teksten om LAN-partyet.
 
 
-tittel.textContent = navn;
-const  infoElement= document.getElementById("info");
-infoElement.textContent = info;
+//tittel.textContent = navn;
+//const  infoElement= document.getElementById("info");
+//infoElement.textContent = info;
 
 
 // ---------- Oppgave 3: Endre utseende ----------
