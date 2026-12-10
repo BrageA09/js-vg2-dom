@@ -41,8 +41,10 @@ const lag = ["Nordlys Gaming", "Team Fløya", "Breivang Bears", "Tromsø Titans"
 //
 // Sjekk: Konsollen viser <p id="info">. Står det null, er id-en skrevet feil.
 
+//Fant id_"tittel
 
-
+const infoElement = document.getElementById("info");
+console.log(infoElement);
 
 // ---------- Oppgave 2: Endre tekst ----------
 // Byggekloss: element.textContent = "..."
@@ -66,9 +68,8 @@ const lag = ["Nordlys Gaming", "Team Fløya", "Breivang Bears", "Tromsø Titans"
 // Sjekk: Overskriften viser «BreiLAN», og under står teksten om LAN-partyet.
 
 
-//tittel.textContent = navn;
-//const  infoElement= document.getElementById("info");
-//infoElement.textContent = info;
+tittel.textContent = navn;
+infoElement.textContent = info;
 
 
 // ---------- Oppgave 3: Endre utseende ----------
