@@ -118,8 +118,8 @@ const colors = ["red", "black", "blue", "orange", "green", "purple"]
 const fargeKnapp = document.getElementById("fargeKnapp");
 fargeKnapp.addEventListener("click", function () {
     const randomcolor = Math.floor(Math.random() * colors.length);
-    infoElement.style.background = (randomcolor, colors[randomcolor]);
-    tittel.style.color = (randomcolor, colors[randomcolor]);
+    infoElement.style.background = (colors[randomcolor]);
+    tittel.style.color = (colors[randomcolor]);
 });
 
 // ---------- Oppgave 6: Telle klikk ----------
@@ -160,7 +160,14 @@ kommerknapp.addEventListener("click", function () {
 // c) Vis «Velkommen til BreiLAN, Sara!» i hilsen, med navnet brukeren skrev.
 //    Hint: "Velkommen til BreiLAN, " + navnFelt.value + "!"
 
+let hilsknapp = document.getElementById("hilsKnapp");
+let navnfelt = document.getElementById("navnFelt");
+let hilsen = document.getElementById("hilsen");
 
+hilsknapp.addEventListener("click", function () {
+    console.log(navnfelt.value);
+    hilsen.textContent = "Velkommen til BreiLAN, " + navnfelt.value + "!";
+});
 
 // ---------- Oppgave 8: Sjekk det brukeren skriver ----------
 // Her bruker du if sammen med .value. "Value" henter inn verdien fra tekstfeltet
@@ -176,7 +183,11 @@ kommerknapp.addEventListener("click", function () {
 // Endre klikk-funksjonen fra oppgave 7: er feltet tomt, skal hilsen
 // vise «Skriv navnet ditt først.»
 
-
+hilsknapp.addEventListener("click", function () {
+    if (navnfelt.value === "") {
+       hilsen.textContent = "Skriv navnet ditt først."; 
+    }
+});
 
 // ---------- Oppgave 9: Lage et nytt element ----------
 // Vi skal bruke:  document.createElement og appendChild
@@ -193,7 +204,6 @@ kommerknapp.addEventListener("click", function () {
 // a) Finn id="spill" og lagre det i variabelen spillListe.
 // b) Legg til «Minecraft» i lista, som i eksempelet.
 // c) Legg til «Rocket League» på samme måte.
-
 
 
 
