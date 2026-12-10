@@ -83,22 +83,24 @@ infoElement.textContent = info;
 // a) Gi tittel en farge.
 // b) Gi infoElement en bakgrunnsfarge.
 
-
+tittel.style.color = "red";
+infoElement.style.background = "black";
 
 // ---------- Oppgave 4: Reagere på et klikk ----------
 // Byggekloss: addEventListener("click", function () { ... })
 // Koden inni funksjonen kjøres hver gang knappen blir klikket.
 //
 // Eksempel:
-// const fargeKnapp = document.getElementById("fargeKnapp");
-// fargeKnapp.addEventListener("click", function () {
-//   console.log("Du klikket på knappen!");
-// });
+//const fargeKnapp = document.getElementById("fargeKnapp");
+//fargeKnapp.addEventListener("click", function () {
+//console.log("Du klikket på knappen!");
+//});
 //
 // Oppgave:
 // Fjern // foran eksempelet og klikk på «Bytt farge».
 //
 // Sjekk: Konsollen viser «Du klikket på knappen!» ved hvert klikk.
+
 
 
 // ---------- Oppgave 5: Klikk som endrer siden ----------
@@ -111,8 +113,14 @@ infoElement.textContent = info;
 // Tips: Lag en liste med farger og en som teller når du går til neste farge. 
 // Sjekk: Tittelen bytter farge når du klikker.
 
+const colors = ["red", "black", "blue", "orange", "green", "purple"]
 
-
+const fargeKnapp = document.getElementById("fargeKnapp");
+fargeKnapp.addEventListener("click", function () {
+    const randomcolor = Math.floor(Math.random() * colors.length);
+    infoElement.style.background = (randomcolor, colors[randomcolor]);
+    tittel.style.color = (randomcolor, colors[randomcolor]);
+});
 
 // ---------- Oppgave 6: Telle klikk ----------
 // Nå skal vi se på en variabel som endres ved klikk.
@@ -130,7 +138,14 @@ infoElement.textContent = info;
 //
 // Sjekk: Tre klikk gir «3 har sagt at de kommer.»
 
+let deltakermengde = 0;
+const kommerknapp = document.getElementById("kommerKnapp");
+const antalldeltakere = document.getElementById("antallDeltakere");
 
+kommerknapp.addEventListener("click", function () {
+    deltakermengde = deltakermengde + 1;
+    antalldeltakere.textContent = deltakermengde;
+});
 
 // ---------- Oppgave 7: Lese det brukeren skriver ----------
 // Byggekloss: felt.value
