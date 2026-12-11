@@ -79,10 +79,27 @@ kjopBakerKnapp.addEventListener("click", function () {
 // ---------- Oppgave 3: Bakerne jobber for deg ----------
 // setInterval kjører koden inni på nytt og på nytt, her hvert sekund (1000 ms).
 //
-Eksempel:
+//Eksempel:
+
+let tjuebollermilestone = false;
+let hundrebollermilestone = false;
 
 setInterval(function () {
   boller = boller + regnPerSekund();
+  if(boller >= 20 && tjuebollermilestone == false) {
+    melding.textContent = "Du har 20 boller!";
+    tjuebollermilestone = true;
+    setTimeout(function () {
+      melding.textContent = "";
+    }, 3500);
+  }
+  if(boller >= 100 && hundrebollermilestone == false) {
+    melding.textContent = "Du har 100 boller!";
+    hundrebollermilestone = true;
+    setTimeout(function () {
+      melding.textContent = "";
+    }, 3500);
+  }
     oppdaterSkjerm() 
 }, 1000);
 
