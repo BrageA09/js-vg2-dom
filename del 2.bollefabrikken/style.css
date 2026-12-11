@@ -1,7 +1,7 @@
 body {
   font-family: system-ui, sans-serif;
-  background: #1e1b2e;
-  color: #f5f0e6;
+  background: #0e0e0e;
+  color: #1fb155;
   margin: 0;
   padding: 2rem;
 }
@@ -24,17 +24,17 @@ main {
 }
 
 #bolle {
-  width: 200px;
-  height: 200px;
-  border-radius: 50%;
-  border: 6px solid #8a4b1c;
-  background: radial-gradient(circle at 35% 35%, #f3c27a, #c47a2c 70%);
+  background: url("pc ikon.png") center / contain no-repeat;
+  border: none;
+  width: 300px;
+  height: 300px;
   cursor: pointer;
   transition: transform 0.08s;
   font-size: 1.3rem;
   font-weight: bold;
-  color: #4a2508;
+  color: #158637;
 }
+
 
 #bolle:active {
   transform: scale(0.93);
@@ -56,7 +56,7 @@ main {
   padding: 0.75rem;
   border: none;
   border-radius: 8px;
-  background: #3b355a;
+  background: #051b10;
   color: inherit;
   font-size: 1rem;
   text-align: left;

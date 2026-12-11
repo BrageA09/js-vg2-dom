@@ -8,29 +8,59 @@
 
 // ---------- Startkode (ikke endre) ----------
 
-let boller = 0;
+let bits = 0;
 let bakere = 0;
 let ovner = 0;
+let Cat8 = 0;
+let BilligDesktop = 0;
+let Utvikler = 0;
+let Server = 0
+let ServerRack = 0;
+
 
 const bakerPris = 10;
 const ovnPris = 50;
+const Cat8Pris = 500;
+const BilligDesktopPris = 2000;
+const UtviklerPris = 10000;
+const ServerPris = 50000;
+const ServerRackPris = 500000;
+
 
 const bolleKnapp = document.getElementById("bolle");
 const kjopBakerKnapp = document.getElementById("kjopBaker");
 const kjopOvnKnapp = document.getElementById("kjopOvn");
+const kjopCat8Knapp = document.getElementById("kjopCat8");
+const kjopBilligDesktopKnapp = document.getElementById("kjopBilligDesktop");
+const kjopUtviklerKnapp = document.getElementById("kjopUtvikler");
+const kjopServerKnapp = document.getElementById("kjopServer");
+const kjopServerRackKnapp = document.getElementById("kjopServerRack");
 const melding = document.getElementById("melding");
 
 // Boller per sekund: en baker lager 1, en ovn lager 5.
 function regnPerSekund() {
-  return bakere * 1 + ovner * 5;
+    return ( 
+      bakere * 1 + 
+      ovner * 5 +
+      Cat8 * 15 +
+      BilligDesktop * 80 +
+      Utvikler * 450 +
+      Server * 2500 +
+      ServerRack * 30000
+  );
 }
 
 // Viser alle tallene på siden. Kall den hver gang et tall endrer seg.
 function oppdaterSkjerm() {
-  document.getElementById("antall").textContent = boller + " boller";
-  document.getElementById("perSekund").textContent = regnPerSekund() + " boller per sekund";
+  document.getElementById("antall").textContent = bits + " bits beskyttet";
+  document.getElementById("perSekund").textContent = regnPerSekund() + " bits per sekund";
   document.getElementById("antallBakere").textContent = bakere;
   document.getElementById("antallOvner").textContent = ovner;
+  document.getElementById("antallCat8").textContent = Cat8;
+  document.getElementById("antallBilligDesktop").textContent = BilligDesktop;
+  document.getElementById("antallUtvikler").textContent = Utvikler;
+  document.getElementById("antallServer").textContent = Server;
+  document.getElementById("antallServerRack").textContent = ServerRack;
 }
 
 
@@ -41,7 +71,7 @@ function oppdaterSkjerm() {
 // ---------- Oppgave 1: Klikk for å bake ----------
 // Eksempel:
 bolleKnapp.addEventListener("click", function () {
-boller = boller + 1;
+bits = bits + 1;
 oppdaterSkjerm()
 });
 //
@@ -56,12 +86,12 @@ oppdaterSkjerm()
 // Eksempel:
 
 kjopBakerKnapp.addEventListener("click", function () {
-  if (boller >= bakerPris) {
-    boller = boller - bakerPris;
+  if (bits >= bakerPris) {
+    bits = bits - bakerPris;
     bakere = bakere + 1;
     oppdaterSkjerm();
   } else {
-      melding.textContent = "Du har ikke nok boller.";
+      melding.textContent = "Du har ikke nok bits.";
       setTimeout(function () {
         melding.textContent = "";
       }, 3500);
@@ -85,16 +115,16 @@ let tjuebollermilestone = false;
 let hundrebollermilestone = false;
 
 setInterval(function () {
-  boller = boller + regnPerSekund();
-  if(boller >= 20 && tjuebollermilestone == false) {
-    melding.textContent = "Du har 20 boller!";
+  bits = bits + regnPerSekund();
+  if(bits >= 20 && tjuebollermilestone == false) {
+    melding.textContent = "Du har 20 bits!";
     tjuebollermilestone = true;
     setTimeout(function () {
       melding.textContent = "";
     }, 3500);
   }
-  if(boller >= 100 && hundrebollermilestone == false) {
-    melding.textContent = "Du har 100 boller!";
+  if(bits >= 100 && hundrebollermilestone == false) {
+    melding.textContent = "Du har 100 bits!";
     hundrebollermilestone = true;
     setTimeout(function () {
       melding.textContent = "";
@@ -120,12 +150,12 @@ setInterval(function () {
 // Sjekk: 2 bakere og 1 ovn gir 7 boller per sekund.
 
 kjopOvnKnapp.addEventListener("click", function () {
-  if (boller >= ovnPris) {
-    boller = boller - ovnPris;
+  if (bits >= ovnPris) {
+    bits = bits - ovnPris;
     ovner = ovner + 1;
     oppdaterSkjerm();
   } else {
-      melding.textContent = "Du har ikke nok boller.";
+      melding.textContent = "Du har ikke nok bits.";
       setTimeout(function () {
         melding.textContent = "";
       }, 3500);
@@ -140,5 +170,67 @@ kjopOvnKnapp.addEventListener("click", function () {
 // b) Gjør spillet til ditt eget: bytt tittel, tekster og farger i
 //    index.html og style.css.
 
+kjopCat8Knapp.addEventListener("click", function () {
+  if (bits >= Cat8Pris) {
+    bits = bits - Cat8Pris;
+    Cat8 = Cat8 + 1;
+    oppdaterSkjerm();
+  } else {
+      melding.textContent = "Du har ikke nok bits.";
+      setTimeout(function () {
+        melding.textContent = "";
+      }, 3500);
+  }
+});
 
+kjopBilligDesktopKnapp.addEventListener("click", function () {
+  if (bits >= BilligDesktopPris) {
+    bits = bits - BilligDesktopPris;
+    BilligDesktop = BilligDesktop + 1;
+    oppdaterSkjerm();
+  } else {
+      melding.textContent = "Du har ikke nok bits.";
+      setTimeout(function () {
+        melding.textContent = "";
+      }, 3500);
+  }
+});
 
+kjopUtviklerKnapp.addEventListener("click", function () {
+  if (bits >= UtviklerPris) {
+    bits = bits - UtviklerPris;
+    Utvikler = Utvikler + 1;
+    oppdaterSkjerm();
+  } else {
+      melding.textContent = "Du har ikke nok bits.";
+      setTimeout(function () {
+        melding.textContent = "";
+      }, 3500);
+  }
+});
+
+kjopServerKnapp.addEventListener("click", function () {
+  if (bits >= ServerPris) {
+    bits = bits - ServerPris;
+    Server = Server + 1;
+    oppdaterSkjerm();
+  } else {
+      melding.textContent = "Du har ikke nok bits.";
+      setTimeout(function () {
+        melding.textContent = "";
+      }, 3500);
+  }
+});
+
+kjopServerRackKnapp.addEventListener("click", function () {
+  if (bits >= ServerRackPris) {
+    bits = bits - ServerRackPris;
+    ServerRack = ServerRack + 1;
+    oppdaterSkjerm();
+  } else {
+      melding.textContent = "Du har ikke nok bits.";
+      setTimeout(function () {
+        melding.textContent = "";
+      }, 3500);
+  }
+});
