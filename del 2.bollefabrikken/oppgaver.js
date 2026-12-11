@@ -79,12 +79,13 @@ kjopBakerKnapp.addEventListener("click", function () {
 // ---------- Oppgave 3: Bakerne jobber for deg ----------
 // setInterval kjører koden inni på nytt og på nytt, her hvert sekund (1000 ms).
 //
-// Eksempel:
-// setInterval(function () {
-//   boller = boller + regnPerSekund();
-//   // kall oppdaterSkjerm() her
-// }, 1000);
-//
+Eksempel:
+
+setInterval(function () {
+  boller = boller + regnPerSekund();
+    oppdaterSkjerm() 
+}, 1000);
+
 // Oppgaver:
 // a) Fjern // foran eksempelet og fyll inn det som mangler.
 //
