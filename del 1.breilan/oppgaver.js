@@ -207,6 +207,20 @@ hilsknapp.addEventListener("click", function () {
 
 
 
+
+let spillListe = document.getElementById("spill");
+
+//const game1 = document.createElement("li");
+//game1.textContent = "Minecraft";
+//spillListe.appendChild(game1);
+
+//const game2 = document.createElement("li");
+//game2.textContent = "Rocket League";
+//spillListe.appendChild(game2);
+
+
+
+
 // ---------- Oppgave 10: Lister med en løkke ----------
 // Her setter du sammen oppgave 9 og for-løkken. Løkka lager ett <li> per spill.
 //
@@ -224,4 +238,19 @@ hilsknapp.addEventListener("click", function () {
 //
 // Sjekk: Siden viser fem spill, fire lag og «4 lag er påmeldt».
 
+for (let i = 0; i < spill.length; i++) {
+    const games = document.createElement("li");
+    games.textContent = spill[i];
+    spillListe.appendChild(games);
+}
 
+let spillag = document.getElementById("lag");
+const antalllag = document.getElementById("antallLag");
+
+for (let i = 0; i < lag.length; i++) {
+    const lagene = document.createElement("li");
+    lagene.textContent = lag[i];
+    spillag.appendChild(lagene);
+}
+
+antalllag.textContent = + lag.length + " lag er påmeldt";
