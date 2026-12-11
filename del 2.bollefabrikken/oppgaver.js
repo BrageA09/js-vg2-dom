@@ -40,10 +40,10 @@ function oppdaterSkjerm() {
 
 // ---------- Oppgave 1: Klikk for å bake ----------
 // Eksempel:
-// bolleKnapp.addEventListener("click", function () {
-//   boller = boller + 1;
-//   // kall oppdaterSkjerm() her
-// });
+bolleKnapp.addEventListener("click", function () {
+boller = boller + 1;
+oppdaterSkjerm()
+});
 //
 // Oppgaver:
 // a) Fjern // foran eksempelet og fyll inn det som mangler.
